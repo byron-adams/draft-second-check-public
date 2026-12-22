@@ -1,0 +1,19 @@
+{
+  "name": "lead-outreach",
+  "recipient_name_must_appear": false,
+  "allowed_phone_numbers": [],
+  "banned_phrases": [
+    "guaranteed",
+    "limited-time",
+    "exclusive offer"
+  ],
+  "model_checks": [
+    "Every fact about the offer or the lead appears in the source text; flag anything not in the source.",
+    "No sensitive data (phone numbers, personal addresses, financial details).",
+    "Tone matches a short, professional first contact with one clear ask.",
+    "Recipient name and company are spelled correctly and match the source.",
+    "No pricing, rent, discounts, guarantees, indemnity, or other commitments.",
+    "Follows any disclosure rules stated in the source.",
+    "No typed sign-off or typed name at the end."
+  ]
+}

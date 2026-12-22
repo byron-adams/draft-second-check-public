@@ -1,0 +1,14 @@
+{
+  "name": "broker-opt-out-letter",
+  "recipient_name_must_appear": true,
+  "allowed_phone_numbers": [],
+  "banned_phrases": [],
+  "model_checks": [
+    "Facts match the approved template and source: requester name and contact email are exactly as in the template.",
+    "No sensitive personal data beyond the template (no phone number, home address, date of birth, ID numbers).",
+    "Tone is polite and plain, not threatening or demanding legal action.",
+    "Recipient / broker name is correct and consistent in the greeting and body.",
+    "No indemnity, liability waiver, legal commitment, or agreement to the broker's terms.",
+    "No typed sign-off or typed name at the end (your email signature adds it)."
+  ]
+}
